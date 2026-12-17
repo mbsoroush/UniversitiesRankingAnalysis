@@ -88,3 +88,7 @@ On Kaggle: attach the dataset and click **Save & Run All** – the file path is 
 ├── requirements.txt
 └── README.md
 ```
+
+## License
+
+This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). See the [LICENSE](LICENSE) file for details.
